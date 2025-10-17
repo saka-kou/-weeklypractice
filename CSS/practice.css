@@ -6,7 +6,9 @@
 
 .header{
     display: flex;
-    justify-content: space-evenly;
+    margin: 10px 0;
+    justify-content: space-around;
+    align-items: center;
 }
 
 #logo{
@@ -27,6 +29,10 @@
     display: flex;
     list-style-type: none;
     font-size: 14.4px;
+}
+
+.list li{
+    margin-left: 30px;
 }
 
 .About_title{
@@ -50,17 +56,14 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 15px;
+    img{
+        width: 7%;
+        height: 7%;
+        border-radius: 100%;
+    }
 }
 
-.About_image{
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    margin-right: 30px;
-    background-image: url(../images/about.jpg);
-    justify-content: center;
-    flex-direction: column;
-}
 
 .right_inner{
     text-align: left;
@@ -76,7 +79,7 @@
 }
 
 .Bicycle_title{
-    width: 106px;
+    width: 122px;
     font-size: 32px;
     text-align: center;
     margin: auto auto 60px auto;
@@ -91,7 +94,7 @@
     display: flex;
     justify-content: center;
     text-align: center;
-    margin: 0 8.6px;
+    gap: 17.2px;
 }
 
 .Bicycle_content h3{
@@ -106,10 +109,14 @@
 .Bicycle_content img{
     width: 274.4px;
     height: 182px;
+    margin-bottom: 10px;
 }
 
 footer{
     text-align: center;
-    font-size: 8px;
-    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 0.5rem;
 }
